@@ -1,0 +1,10 @@
+#EXTM3U
+#EXT-X-VERSION:3
+#EXT-X-TARGETDURATION:-1
+#EXT-X-MEDIA-SEQUENCE:3014
+#EXTINF:-1,
+http://116.121.59.72:9981/stream/channel/1005e00dbbec94fa17a61906218d523b?media_3012.ts
+#EXTINF:-1,
+http://116.121.59.72:9981/stream/channel/1005e00dbbec94fa17a61906218d523b5?media_3013.ts
+#EXTINF:-1,
+http://116.121.59.72:9981/stream/channel/1005e00dbbec94fa17a61906218d523b?media_3014.ts
